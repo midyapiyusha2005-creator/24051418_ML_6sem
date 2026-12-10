@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="480" viewBox="0 0 700 480">
+<rect width="700" height="480" fill="white"/>
+<text x="350" y="32" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold">Original Dataset</text>
+<path d="M80 60 V400 H650" fill="none" stroke="#222" stroke-width="2"/>
+<g stroke="#ddd" stroke-width="1">
+<path d="M80 340 H650 M80 280 H650 M80 220 H650 M80 160 H650 M80 100 H650"/>
+<path d="M175 60 V400 M270 60 V400 M365 60 V400 M460 60 V400 M555 60 V400"/>
+</g>
+<g font-family="Arial" font-size="14" fill="#222" text-anchor="middle">
+<text x="80" y="422">0</text><text x="175" y="422">1</text><text x="270" y="422">2</text><text x="365" y="422">3</text><text x="460" y="422">4</text><text x="555" y="422">5</text>
+<text x="62" y="345">1</text><text x="62" y="285">2</text><text x="62" y="225">3</text><text x="62" y="165">4</text><text x="62" y="105">5</text>
+<text x="365" y="458" font-size="17">x</text><text x="24" y="230" font-size="17" transform="rotate(-90 24 230)">y</text>
+</g>
+<g fill="#2563eb" stroke="#1e3a8a" stroke-width="2">
+<circle cx="175" cy="280" r="7"/><circle cx="270" cy="160" r="7"/><circle cx="365" cy="100" r="7"/><circle cx="460" cy="160" r="7"/><circle cx="555" cy="100" r="7"/>
+</g></svg>
