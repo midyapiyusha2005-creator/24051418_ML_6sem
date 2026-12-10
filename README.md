@@ -150,3 +150,17 @@ The estimated sales for 2024 are **₹20 crores**.
 | 2023 | 19 |
 | **2024 (forecast)** | **20** |
 
+
+
+## 4. Sales graphs
+
+### Scatter plot of actual sales (2019–2023)
+
+![Sales scatter plot](sales_scatter_plot.svg)
+
+### Trend line and 2024 forecast
+
+![Sales trend and forecast graph](sales_forecast_graph.svg)
+
+The red line shows the fitted trend **Y = 14 + 2x**. The green point marks the forecast for 2024: **₹20 crores**.
+
