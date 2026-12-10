@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500">
+<rect width="760" height="500" fill="#ffffff"/>
+<text x="380" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#222">Sales Trend and 2024 Forecast</text>
+<g stroke="#dddddd" stroke-width="1">
+<path d="M95 400H700 M95 340H700 M95 280H700 M95 220H700 M95 160H700 M95 100H700"/>
+<path d="M150 70V400 M250 70V400 M350 70V400 M450 70V400 M550 70V400 M650 70V400"/>
+</g>
+<path d="M95 70V400H700" fill="none" stroke="#222" stroke-width="2"/>
+<g font-family="Arial,sans-serif" font-size="14" fill="#222">
+<text x="80" y="405" text-anchor="end">8</text><text x="80" y="345" text-anchor="end">10</text><text x="80" y="285" text-anchor="end">12</text><text x="80" y="225" text-anchor="end">14</text><text x="80" y="165" text-anchor="end">16</text><text x="80" y="105" text-anchor="end">18</text><text x="80" y="45" text-anchor="end">20</text>
+<text x="150" y="425" text-anchor="middle">2019</text><text x="250" y="425" text-anchor="middle">2020</text><text x="350" y="425" text-anchor="middle">2021</text><text x="450" y="425" text-anchor="middle">2022</text><text x="550" y="425" text-anchor="middle">2023</text><text x="650" y="425" text-anchor="middle">2024</text>
+<text x="380" y="465" text-anchor="middle" font-size="16">Year</text><text x="24" y="235" text-anchor="middle" font-size="16" transform="rotate(-90 24 235)">Sales (₹ crores)</text>
+</g>
+<!-- Trend equation Y = 14 + 2x, with x = year - 2021 -->
+<path d="M150 340 L650 40" fill="none" stroke="#dc2626" stroke-width="3"/>
+<!-- Actual sales observations -->
+<g fill="#2563eb" stroke="#1e40af" stroke-width="2">
+<circle cx="150" cy="340" r="7"/><circle cx="250" cy="280" r="7"/><circle cx="350" cy="190" r="7"/><circle cx="450" cy="220" r="7"/><circle cx="550" cy="70" r="7"/>
+</g>
+<!-- Forecast value for 2024 = 20 -->
+<circle cx="650" cy="40" r="9" fill="#16a34a" stroke="#166534" stroke-width="2"/>
+<g font-family="Arial,sans-serif" font-size="14">
+<text x="475" y="90" fill="#dc2626">Trend: Y = 14 + 2x</text>
+<text x="565" y="25" fill="#166534" font-weight="bold">2024 forecast = 20</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="13">
+<circle cx="160" cy="485" r="5" fill="#2563eb"/><text x="172" y="490" fill="#222">Actual sales</text>
+<path d="M300 485H330" stroke="#dc2626" stroke-width="3"/><text x="338" y="490" fill="#222">Trend line</text>
+<circle cx="465" cy="485" r="5" fill="#16a34a"/><text x="477" y="490" fill="#222">2024 forecast</text>
+</g>
+</svg>
