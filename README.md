@@ -92,3 +92,61 @@ The program calculates the coefficients using the full normal equations and save
 - Intercept (a): **2.2**
 - Slope (b): **0.6**
 - Regression line: **y = 2.2 + 0.6x**
+
+
+---
+
+# Question 2: Sales Trend and Forecast for 2024
+
+Sales (in crores) from 2019 to 2023 are 10, 12, 15, 14, and 19. Fit a linear trend and forecast sales for 2024.
+
+## 1. Assign coded time values
+
+Take 2021 as the origin, so x = 0 for 2021.
+
+| Year | Sales (Y) | x | xY | x² |
+|---:|---:|---:|---:|---:|
+| 2019 | 10 | -2 | -20 | 4 |
+| 2020 | 12 | -1 | -12 | 1 |
+| 2021 | 15 | 0 | 0 | 0 |
+| 2022 | 14 | 1 | 14 | 1 |
+| 2023 | 19 | 2 | 38 | 4 |
+| **Total** | **70** | **0** | **20** | **10** |
+
+## 2. Calculate the trend equation
+
+The linear trend equation is:
+
+**Y = a + bx**
+
+Since Σx = 0:
+
+a = ΣY / n = 70 / 5 = 14
+
+b = ΣxY / Σx² = 20 / 10 = 2
+
+Therefore:
+
+**Y = 14 + 2x**
+
+## 3. Forecast for 2024
+
+For 2024, x = 3.
+
+Y = 14 + 2(3)  
+Y = 14 + 6  
+**Y = 20 crores**
+
+## Result
+
+The estimated sales for 2024 are **₹20 crores**.
+
+| Year | Actual sales / forecast (₹ crores) |
+|---:|---:|
+| 2019 | 10 |
+| 2020 | 12 |
+| 2021 | 15 |
+| 2022 | 14 |
+| 2023 | 19 |
+| **2024 (forecast)** | **20** |
+
