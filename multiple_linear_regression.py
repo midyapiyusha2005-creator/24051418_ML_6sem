@@ -33,7 +33,6 @@ y = data[:, 0]
 predictors = data[:, 1:]
 X = np.column_stack((np.ones(len(y)), predictors))
 
-# Solve the least-squares normal equations.
 beta = np.linalg.solve(X.T @ X, X.T @ y)
 predicted = X @ beta
 
