@@ -52,8 +52,6 @@ plt.legend()
 plt.tight_layout()
 plt.savefig("dataset_graph.png", dpi=200)
 plt.show()
-
-# Graph 2: observations and fitted regression line
 line_x = [i / 10 for i in range(10, 51)]
 line_y = [a + b * value for value in line_x]
 
