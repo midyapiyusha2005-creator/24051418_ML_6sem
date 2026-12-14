@@ -291,3 +291,91 @@ The program solves the least-squares normal equations, prints the four coefficie
 \[
 \boxed{\hat{Y}=12.0114+1.3089X_1+1.6672X_2-2.1230X_3}
 \]
+
+---
+
+# Question 4: Simple Linear Regression Using Gradient Descent
+
+Given the observations:
+
+| x | y |
+|---:|---:|
+| 1 | 3 |
+| 2 | 5 |
+| 3 | 7 |
+
+## 1. Model
+
+The prediction equation is:
+
+\[
+\hat y = w_0 + w_1x
+\]
+
+Here, \(w_0\) is the intercept and \(w_1\) is the slope.
+
+## 2. Cost function (error)
+
+For \(m=3\) observations, use the mean squared error cost with the \(1/(2m)\) convention:
+
+\[
+J(w_0,w_1)=\frac{1}{2m}\sum_{i=1}^{m}(w_0+w_1x_i-y_i)^2
+\]
+
+The partial derivatives are:
+
+\[
+\frac{\partial J}{\partial w_0}=\frac{1}{m}\sum(\hat y_i-y_i)
+\]
+
+\[
+\frac{\partial J}{\partial w_1}=\frac{1}{m}\sum(\hat y_i-y_i)x_i
+\]
+
+## 3. Gradient descent updates
+
+Start with \(w_0=0\), \(w_1=0\), and learning rate \(\alpha=0.1\). At each iteration, calculate both gradients using the current weights, then update:
+
+\[
+w_0 \leftarrow w_0-\alpha\frac{\partial J}{\partial w_0}
+\qquad
+w_1 \leftarrow w_1-\alpha\frac{\partial J}{\partial w_1}
+\]
+
+The Python program performs 1000 iterations and prints the final weights and cost.
+
+## 4. Final result
+
+The data follows the line exactly:
+
+\[
+\boxed{w_0=1,\quad w_1=2}
+\]
+
+Therefore, the fitted equation is:
+
+\[
+\boxed{\hat y=1+2x}
+\]
+
+The minimum cost is zero (up to floating-point rounding).
+
+## 5. Error graph
+
+The contour graph shows the cost for different combinations of \(w_0\) and \(w_1\), together with the gradient descent path toward the minimum at (1, 2).
+
+![Gradient descent error contour](gradient_descent_error_contour.svg)
+
+The Python program also generates a cost-versus-iteration graph named `gradient_descent_cost.png` when it is run.
+
+## 6. Python implementation
+
+File: `gradient_descent.py`
+
+Install the required libraries:
+
+    python -m pip install numpy matplotlib
+
+Run:
+
+    python gradient_descent.py
