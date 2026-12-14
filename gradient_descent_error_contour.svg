@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+<rect width="900" height="620" fill="#fff"/>
+<text x="450" y="35" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold">Error J(w0, w1) with Gradient Descent</text>
+<defs><clipPath id="plot"><rect x="100" y="70" width="700" height="450"/></clipPath></defs>
+<rect x="100" y="70" width="700" height="450" fill="#f4f7f6" stroke="#333"/>
+<g clip-path="url(#plot)" fill="none" stroke="#78a99a" stroke-width="2">
+<ellipse cx="450" cy="295" rx="35" ry="44"/><ellipse cx="450" cy="295" rx="65" ry="82"/><ellipse cx="450" cy="295" rx="100" ry="126"/><ellipse cx="450" cy="295" rx="145" ry="183"/><ellipse cx="450" cy="295" rx="200" ry="252"/>
+</g>
+<g stroke="#333" stroke-width="1.5"><path d="M100 520H810 M100 520V65"/></g>
+<g font-family="Arial" font-size="14" fill="#222"><text x="450" y="560" text-anchor="middle">w0 (intercept)</text><text x="28" y="295" text-anchor="middle" transform="rotate(-90 28 295)">w1 (slope)</text><text x="100" y="540">-1</text><text x="275" y="540">0</text><text x="450" y="540">1</text><text x="625" y="540">2</text><text x="800" y="540">3</text><text x="80" y="520">0</text><text x="80" y="295">2</text><text x="80" y="75">4</text></g>
+<path d="M275 520 C305 470 350 405 395 350 S440 305 450 295" fill="none" stroke="#d62828" stroke-width="4"/>
+<circle cx="275" cy="520" r="7" fill="#fff" stroke="#111" stroke-width="2"/><circle cx="450" cy="295" r="8" fill="#d62828" stroke="#111" stroke-width="2"/>
+<g font-family="Arial" font-size="14"><text x="290" y="500">Start (0, 0)</text><text x="465" y="285">Minimum (1, 2)</text></g>
+<text x="450" y="595" text-anchor="middle" font-family="Arial" font-size="12" fill="#555">Illustrative contour and descent path; the Python script generates the numerical plot.</text>
+</svg>
